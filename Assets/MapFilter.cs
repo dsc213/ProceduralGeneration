@@ -77,6 +77,7 @@ public class MapFilter
                 { 
                     filteredMap[y, x] = _posibleTiles[2]; 
                 }
+                else filteredMap[y,x] = originalMap[y,x];
 
             }
 

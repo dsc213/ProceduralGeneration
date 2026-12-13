@@ -208,10 +208,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecdd7be8de61be9a4861c2f15f6eb3bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  mapWidth: 30
-  mapHeight: 20
-  tileA: {fileID: 11400000, guid: 64082283a270d23cdabf44d1340d77e4, type: 2}
-  tileB: {fileID: 11400000, guid: 5192f7472fdfa80d48b0478a99b497ac, type: 2}
+  mapWidth: 100
+  mapHeight: 100
+  tileA: {fileID: 11400000, guid: 5192f7472fdfa80d48b0478a99b497ac, type: 2}
+  tileB: {fileID: 11400000, guid: 64082283a270d23cdabf44d1340d77e4, type: 2}
+  tileC: {fileID: 11400000, guid: 4df795a714ae80a748ba3e513abbec4e, type: 2}
   targetTilemap: {fileID: 1750326613}
 --- !u!1 &519420028
 GameObject:
@@ -446,7 +447,7 @@ GameObject:
   - component: {fileID: 1750326613}
   - component: {fileID: 1750326612}
   m_Layer: 0
-  m_Name: Tilemap
+  m_Name: TileMap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
