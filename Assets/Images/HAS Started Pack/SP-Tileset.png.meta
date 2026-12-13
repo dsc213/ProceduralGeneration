@@ -1,0 +1,1885 @@
+fileFormatVersion: 2
+guid: b320db48ec6811c2c9b92ad5bb9997bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3708556553973684439
+    second: SP-Tileset_0
+  - first:
+      213: 5139987589948293268
+    second: SP-Tileset_1
+  - first:
+      213: -3454142727672016249
+    second: SP-Tileset_2
+  - first:
+      213: -4527554010959410680
+    second: SP-Tileset_3
+  - first:
+      213: 2685464998144402211
+    second: SP-Tileset_4
+  - first:
+      213: 5149073260521679062
+    second: SP-Tileset_5
+  - first:
+      213: -3989771586714859847
+    second: SP-Tileset_6
+  - first:
+      213: -5033820107538539700
+    second: SP-Tileset_7
+  - first:
+      213: 7784679070650988316
+    second: SP-Tileset_8
+  - first:
+      213: -6652195029116946926
+    second: SP-Tileset_9
+  - first:
+      213: -5253899381197865372
+    second: SP-Tileset_10
+  - first:
+      213: 612075221334429870
+    second: SP-Tileset_11
+  - first:
+      213: 5122601433197648314
+    second: SP-Tileset_12
+  - first:
+      213: 8853442015171235530
+    second: SP-Tileset_13
+  - first:
+      213: 3835974245190338966
+    second: SP-Tileset_14
+  - first:
+      213: 7135322279179145446
+    second: SP-Tileset_15
+  - first:
+      213: 2364031564153893388
+    second: SP-Tileset_16
+  - first:
+      213: 6308895232882885721
+    second: SP-Tileset_17
+  - first:
+      213: -556528026259819512
+    second: SP-Tileset_18
+  - first:
+      213: 3551515555375593510
+    second: SP-Tileset_19
+  - first:
+      213: 3343321887263112873
+    second: SP-Tileset_20
+  - first:
+      213: -2698578976647814509
+    second: SP-Tileset_21
+  - first:
+      213: -3710652775406754617
+    second: SP-Tileset_22
+  - first:
+      213: 5172200310692060806
+    second: SP-Tileset_23
+  - first:
+      213: -2780227565842761625
+    second: SP-Tileset_24
+  - first:
+      213: -7566921264395119089
+    second: SP-Tileset_25
+  - first:
+      213: -8571413536426192455
+    second: SP-Tileset_26
+  - first:
+      213: 6033435544107268592
+    second: SP-Tileset_27
+  - first:
+      213: -8950994362667625382
+    second: SP-Tileset_28
+  - first:
+      213: 9122310451092776112
+    second: SP-Tileset_29
+  - first:
+      213: -5816010932629197693
+    second: SP-Tileset_30
+  - first:
+      213: -2135688485138006949
+    second: SP-Tileset_31
+  - first:
+      213: -3855164302515481456
+    second: SP-Tileset_32
+  - first:
+      213: 2562595990759832916
+    second: SP-Tileset_33
+  - first:
+      213: -3333732385659365979
+    second: SP-Tileset_34
+  - first:
+      213: -1836388512113597042
+    second: SP-Tileset_35
+  - first:
+      213: -3856926199422287939
+    second: SP-Tileset_36
+  - first:
+      213: 7264411219856817460
+    second: SP-Tileset_37
+  - first:
+      213: -9022792034937150961
+    second: SP-Tileset_38
+  - first:
+      213: -322295101202326527
+    second: SP-Tileset_39
+  - first:
+      213: -6517028327716484991
+    second: SP-Tileset_40
+  - first:
+      213: -6426815319010033113
+    second: SP-Tileset_41
+  - first:
+      213: -2113541351328341634
+    second: SP-Tileset_42
+  - first:
+      213: -1146922116088194656
+    second: SP-Tileset_43
+  - first:
+      213: -6697606128982486502
+    second: SP-Tileset_44
+  - first:
+      213: 6410251529218108359
+    second: SP-Tileset_45
+  - first:
+      213: 9073730743641352351
+    second: SP-Tileset_46
+  - first:
+      213: -730572636702096291
+    second: SP-Tileset_47
+  - first:
+      213: -9003422810822556273
+    second: SP-Tileset_48
+  - first:
+      213: 2021629442671172260
+    second: SP-Tileset_49
+  - first:
+      213: 2855729020493371002
+    second: SP-Tileset_50
+  - first:
+      213: 9161912296346867529
+    second: SP-Tileset_51
+  - first:
+      213: -1677742530807319276
+    second: SP-Tileset_52
+  - first:
+      213: -9069609395954518696
+    second: SP-Tileset_53
+  - first:
+      213: -481757258943010313
+    second: SP-Tileset_54
+  - first:
+      213: -7940082879730295042
+    second: SP-Tileset_55
+  - first:
+      213: 4114605066290913965
+    second: SP-Tileset_56
+  - first:
+      213: -7149169928447620630
+    second: SP-Tileset_57
+  - first:
+      213: 3272632480687434155
+    second: SP-Tileset_58
+  - first:
+      213: -3826831074839524950
+    second: SP-Tileset_59
+  - first:
+      213: 145228814214414432
+    second: SP-Tileset_60
+  - first:
+      213: -7467019562975943474
+    second: SP-Tileset_61
+  - first:
+      213: 5387864648726029042
+    second: SP-Tileset_62
+  - first:
+      213: -3438066273988584067
+    second: SP-Tileset_63
+  - first:
+      213: 151581052738065360
+    second: SP-Tileset_64
+  - first:
+      213: -6207503958382563823
+    second: SP-Tileset_65
+  - first:
+      213: 2022103767655312643
+    second: SP-Tileset_66
+  - first:
+      213: 4108023573772594311
+    second: SP-Tileset_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SP-Tileset_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 592
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5068647, y: 0.47940826}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927a3f2867f888cc0800000000000000
+      internalID: -3708556553973684439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 612
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490c8c0fa77e45740800000000000000
+      internalID: 5139987589948293268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_2
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 609
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7825c917d7b6010d0800000000000000
+      internalID: -3454142727672016249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 609
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a8e537d95ea21c0800000000000000
+      internalID: -4527554010959410680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_4
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 613
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32364270030b44520800000000000000
+      internalID: 2685464998144402211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_5
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 610
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d86bd779de257740800000000000000
+      internalID: 5149073260521679062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_6
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 615
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b60aee61eb71a8c0800000000000000
+      internalID: -3989771586714859847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_7
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 609
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b52f25847442ab0800000000000000
+      internalID: -5033820107538539700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_8
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 616
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17f198ae5cb80c60800000000000000
+      internalID: 7784679070650988316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_9
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 611
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2167dd8add7aea3a0800000000000000
+      internalID: -6652195029116946926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_10
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 612
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e7e0269566617b0800000000000000
+      internalID: -5253899381197865372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_11
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 616
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0157fbb278e7800800000000000000
+      internalID: 612075221334429870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_12
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 596
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab917afdcd2271740800000000000000
+      internalID: 5122601433197648314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_13
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 595
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceccc1fa9ebdda70800000000000000
+      internalID: 8853442015171235530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 616
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6990e1c804e1c3530800000000000000
+      internalID: 3835974245190338966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_15
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 610
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e05760fec1c50360800000000000000
+      internalID: 7135322279179145446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_16
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 609
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c023433be2abec020800000000000000
+      internalID: 2364031564153893388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_17
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 593
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954c321d9c2bd8750800000000000000
+      internalID: 6308895232882885721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_18
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 609
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804fb3f65b0d648f0800000000000000
+      internalID: -556528026259819512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_19
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 593
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628bf64b494894130800000000000000
+      internalID: 3551515555375593510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_20
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 599
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae3b14fa8dd56e20800000000000000
+      internalID: 3343321887263112873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_21
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 593
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392e19ae7b8bc8ad0800000000000000
+      internalID: -2698578976647814509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_22
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 600
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4201de5fc118cc0800000000000000
+      internalID: -3710652775406754617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_23
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 594
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e17f177c857c740800000000000000
+      internalID: 5172200310692060806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_24
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 600
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768713752c5aa69d0800000000000000
+      internalID: -2780227565842761625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_25
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 595
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0611688335ecf690800000000000000
+      internalID: -7566921264395119089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_26
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 593
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1975a4dc83c0980800000000000000
+      internalID: -8571413536426192455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_27
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 600
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9babd29a11bb350800000000000000
+      internalID: 6033435544107268592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_28
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 593
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a541ca23d0ea7c380800000000000000
+      internalID: -8950994362667625382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_29
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 600
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4e730f505f89e70800000000000000
+      internalID: 9122310451092776112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_30
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 599
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c29de0fd0694fa0800000000000000
+      internalID: -5816010932629197693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_31
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 594
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cf47c53a28c52e0800000000000000
+      internalID: -2135688485138006949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_32
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 599
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0945ccd0e74bf7ac0800000000000000
+      internalID: -3855164302515481456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_33
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 594
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d7414f97b209320800000000000000
+      internalID: 2562595990759832916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_34
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 592
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5de80ee043cb1d0800000000000000
+      internalID: -3333732385659365979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_35
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 601
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e856cd9b066d386e0800000000000000
+      internalID: -1836388512113597042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 593
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf79867e02797ac0800000000000000
+      internalID: -3856926199422287939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_37
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 594
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d7de5148f50d460800000000000000
+      internalID: 7264411219856817460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 271
+        width: 256
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02e853f27a98c280800000000000000
+      internalID: -9022792034937150961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_39
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 240
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c9cf3205af68bf0800000000000000
+      internalID: -322295101202326527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_40
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 208
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1880d4fb34dde85a0800000000000000
+      internalID: -6517028327716484991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_41
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 159
+        width: 34
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7224e51a48d5fc6a0800000000000000
+      internalID: -6426815319010033113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_42
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 208
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71a9f7c6513ba2e0800000000000000
+      internalID: -2113541351328341634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_43
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 208
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9168d79605510f0800000000000000
+      internalID: -1146922116088194656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_44
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 247
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12158c06b25d03a0800000000000000
+      internalID: -6697606128982486502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_45
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 240
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb23f78dc9c5f850800000000000000
+      internalID: 6410251529218108359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98a842690e5ced70800000000000000
+      internalID: 9073730743641352351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_47
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 224
+        width: 48
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5440c2ce0c7cd5f0800000000000000
+      internalID: -730572636702096291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_48
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 208
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85c54ed7aa6d0380800000000000000
+      internalID: -9003422810822556273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 159
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aad2ed54454e0c10800000000000000
+      internalID: 2021629442671172260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_50
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 160
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a761841f96691a720800000000000000
+      internalID: 2855729020493371002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_51
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 160
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947d90f01b6a52f70800000000000000
+      internalID: 9161912296346867529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_52
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 160
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4153aaaae0677b8e0800000000000000
+      internalID: -1677742530807319276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_53
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 192
+        width: 48
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855f596ae46422280800000000000000
+      internalID: -9069609395954518696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 161
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f96cb053547059f0800000000000000
+      internalID: -481757258943010313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_55
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 111
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efed38270b82fc190800000000000000
+      internalID: -7940082879730295042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 17
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2ea47f1830a1930800000000000000
+      internalID: 4114605066290913965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_57
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 63
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae989f7f3db09cc90800000000000000
+      internalID: -7149169928447620630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_58
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 50
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9a7cbe6e9ba6d20800000000000000
+      internalID: 3272632480687434155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_59
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 65
+        width: 44
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa983c0b96d54eac0800000000000000
+      internalID: -3826831074839524950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_60
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 33
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060c66a46d4f30200800000000000000
+      internalID: 145228814214414432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_61
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 17
+        width: 14
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec42de9f441df5890800000000000000
+      internalID: -7467019562975943474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_62
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f223351a5a85ca40800000000000000
+      internalID: 5387864648726029042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_63
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 33
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7dd8a080f88940d0800000000000000
+      internalID: -3438066273988584067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_64
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 66
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3d1231a268a1200800000000000000
+      internalID: 151581052738065360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_65
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ea6c2e9048ad9a0800000000000000
+      internalID: -6207503958382563823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_66
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30de212c9a4ff0c10800000000000000
+      internalID: 2022103767655312643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SP-Tileset_67
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c65a3dca1a20930800000000000000
+      internalID: 4108023573772594311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7637131a03c25bc2d93c86c4b7dd17e9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SP-Tileset_0: -3708556553973684439
+      SP-Tileset_1: 5139987589948293268
+      SP-Tileset_10: -5253899381197865372
+      SP-Tileset_11: 612075221334429870
+      SP-Tileset_12: 5122601433197648314
+      SP-Tileset_13: 8853442015171235530
+      SP-Tileset_14: 3835974245190338966
+      SP-Tileset_15: 7135322279179145446
+      SP-Tileset_16: 2364031564153893388
+      SP-Tileset_17: 6308895232882885721
+      SP-Tileset_18: -556528026259819512
+      SP-Tileset_19: 3551515555375593510
+      SP-Tileset_2: -3454142727672016249
+      SP-Tileset_20: 3343321887263112873
+      SP-Tileset_21: -2698578976647814509
+      SP-Tileset_22: -3710652775406754617
+      SP-Tileset_23: 5172200310692060806
+      SP-Tileset_24: -2780227565842761625
+      SP-Tileset_25: -7566921264395119089
+      SP-Tileset_26: -8571413536426192455
+      SP-Tileset_27: 6033435544107268592
+      SP-Tileset_28: -8950994362667625382
+      SP-Tileset_29: 9122310451092776112
+      SP-Tileset_3: -4527554010959410680
+      SP-Tileset_30: -5816010932629197693
+      SP-Tileset_31: -2135688485138006949
+      SP-Tileset_32: -3855164302515481456
+      SP-Tileset_33: 2562595990759832916
+      SP-Tileset_34: -3333732385659365979
+      SP-Tileset_35: -1836388512113597042
+      SP-Tileset_36: -3856926199422287939
+      SP-Tileset_37: 7264411219856817460
+      SP-Tileset_38: -9022792034937150961
+      SP-Tileset_39: -322295101202326527
+      SP-Tileset_4: 2685464998144402211
+      SP-Tileset_40: -6517028327716484991
+      SP-Tileset_41: -6426815319010033113
+      SP-Tileset_42: -2113541351328341634
+      SP-Tileset_43: -1146922116088194656
+      SP-Tileset_44: -6697606128982486502
+      SP-Tileset_45: 6410251529218108359
+      SP-Tileset_46: 9073730743641352351
+      SP-Tileset_47: -730572636702096291
+      SP-Tileset_48: -9003422810822556273
+      SP-Tileset_49: 2021629442671172260
+      SP-Tileset_5: 5149073260521679062
+      SP-Tileset_50: 2855729020493371002
+      SP-Tileset_51: 9161912296346867529
+      SP-Tileset_52: -1677742530807319276
+      SP-Tileset_53: -9069609395954518696
+      SP-Tileset_54: -481757258943010313
+      SP-Tileset_55: -7940082879730295042
+      SP-Tileset_56: 4114605066290913965
+      SP-Tileset_57: -7149169928447620630
+      SP-Tileset_58: 3272632480687434155
+      SP-Tileset_59: -3826831074839524950
+      SP-Tileset_6: -3989771586714859847
+      SP-Tileset_60: 145228814214414432
+      SP-Tileset_61: -7467019562975943474
+      SP-Tileset_62: 5387864648726029042
+      SP-Tileset_63: -3438066273988584067
+      SP-Tileset_64: 151581052738065360
+      SP-Tileset_65: -6207503958382563823
+      SP-Tileset_66: 2022103767655312643
+      SP-Tileset_67: 4108023573772594311
+      SP-Tileset_7: -5033820107538539700
+      SP-Tileset_8: 7784679070650988316
+      SP-Tileset_9: -6652195029116946926
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
