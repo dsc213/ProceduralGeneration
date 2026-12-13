@@ -214,6 +214,8 @@ MonoBehaviour:
   tileB: {fileID: 11400000, guid: 64082283a270d23cdabf44d1340d77e4, type: 2}
   tileC: {fileID: 11400000, guid: 4df795a714ae80a748ba3e513abbec4e, type: 2}
   targetTilemap: {fileID: 1750326613}
+  smoothIterations: 15
+  islandFilterIterations: 4
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
